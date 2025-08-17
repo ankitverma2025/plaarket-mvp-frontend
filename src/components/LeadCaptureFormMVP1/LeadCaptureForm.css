@@ -1,0 +1,116 @@
+.signup-section {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+    background-color: #f7fee7;
+}
+
+.section-title {
+    font-size: 1.875rem;
+    /* 3xl */
+    font-weight: 700;
+    /* bold */
+    text-align: center;
+    color: #065f46;
+    margin-bottom: 3rem;
+}
+
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 36rem;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e5e7eb;
+}
+
+.form-label {
+    margin-top: 1rem;
+    font-weight: 700;
+    color: #047857;
+}
+
+.form-input {
+    margin-top: 0.5rem;
+    padding: 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 0.375rem;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.form-input:focus {
+    outline: none;
+    ring-width: 2px;
+    ring-color: #10b981;
+}
+
+/* Error text styling */
+.error-text {
+    color: #d93025;
+    /* Google-style red */
+    font-size: 0.85rem;
+    /* slightly smaller than body text */
+    margin-top: 0.25rem;
+    /* small gap from input field */
+    display: block;
+    /* forces it onto a new line */
+    font-weight: 500;
+}
+
+/* Optional: add a red border for invalid fields */
+.form-input:invalid,
+.form-input.error {
+    border: 1px solid #d93025 !important;
+    background-color: #fff6f6;
+    /* subtle red background */
+}
+
+/* Space between fields when error message is present */
+.signup-form .form-input+.error-text {
+    margin-bottom: 0.75rem;
+}
+
+.submit-button {
+    margin-top: 2rem;
+    background-color: #059669;
+    color: #fff;
+    font-weight: 700;
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 300ms;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.submit-button:hover {
+    background-color: #047857;
+}
+
+.thank-you-message {
+    text-align: center;
+    padding: 2rem;
+    background-color: #ecfdf5;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border: 2px solid #10b981;
+    max-width: 32rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.thank-you-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #047857;
+    margin-bottom: 1rem;
+}
+
+.thank-you-text {
+    font-size: 1.125rem;
+    color: #4b5563;
+    margin-bottom: 1rem;
+}
